@@ -6,11 +6,11 @@ import { askAstra } from './assistant.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const staticFiles = new Map([
-  ['/assets/blr-mark.svg', ['assets/blr-mark.svg', 'image/svg+xml']],
+  ['/assets/blr-enterprises.png', ['assets/blr-enterprises.png', 'image/png']],
   ['/', ['index.html', 'text/html']], ['/index.html', ['index.html', 'text/html']],
   ['/style.css', ['style.css', 'text/css']], ['/assistant.css', ['assistant.css', 'text/css']],
   ['/script.js', ['script.js', 'text/javascript']], ['/assistant.js', ['assistant.js', 'text/javascript']],
-  ...['hero-bg.png', 'logistics-service.png', 'construction-service.png', 'projects/manasyati.png', 'projects/sams.png', 'projects/kardhan.png', 'projects/logo.png', 'projects/ugram.png'].map(name =>
+  ...['hero-bg.png', 'logistics-service.png', 'greenlam.png', 'construction-service.png', 'projects/manasyati.png', 'projects/sams.png', 'projects/kardhan.png', 'projects/logo.png', 'projects/ugram.png'].map(name =>
     [`/assets/${name}`, [`assets/${name}`, 'image/png']])
 ]);
 
