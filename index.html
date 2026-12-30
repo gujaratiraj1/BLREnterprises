@@ -1,530 +1,242 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BLR Enterprises | Design • Engineer • Deliver</title>
-  <meta name="description"
-    content="BLR Enterprises in Bengaluru offers road logistics, building construction, GeM portal and procurement bids, and IT &amp; Consulting services. Contact our team to discuss your requirements.">
-
-  <link rel="icon" type="image/png" href="assets/blr-enterprises.png">
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
-    rel="stylesheet">
-
-  <!-- Core Stylesheet -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLR Enterprises | Logistics, Construction, Procurement &amp; IT</title>
+  <meta name="description" content="BLR Enterprises in Bengaluru handles road freight across India, building construction, GeM and procurement bids, and IT consulting. Request a quote for your project.">
+  <link rel="icon" href="assets/brand.webp">
+  <link rel="preload" as="image" href="assets/freight.webp">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="assistant.css">
+  <noscript>
+    <style>
+      .controls, .service-nav, .tools button, #quote-form { display:none !important }
+      .detail article[hidden] { display:block !important; margin-top:60px }
+    </style>
+  </noscript>
+  <script defer src="site-config.js"></script>
+  <script defer src="script.js"></script>
+  <script defer src="assistant.js"></script>
 </head>
-
-<body class="dark-theme">
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  <!-- Top Navigation Bar -->
-  <header class="main-header">
-    <div class="container nav-container">
-      <a href="#home" class="brand-logo" aria-label="BLR Enterprises home">
-        <span class="brand-emblem" aria-hidden="true"></span>
-        <span class="brand-wordmark" aria-hidden="true"></span>
-      </a>
-
-      <!-- Desktop Menu -->
-      <nav class="desktop-menu">
-        <a href="#home" class="menu-link active">Home</a>
-        <a href="#about" class="menu-link">About</a>
-        <a href="#services" class="menu-link">Services</a>
-        <a href="#credentials" class="menu-link">Credentials</a>
-        <a href="#contact" class="menu-link">Contact</a>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.5 2a16 16 0 0 0 6.5 6.5l2-2.5 5 2v3c0 1.4-1 2.3-2.5 2.2C10.4 20.4 3.6 13.6 2.8 5.5 2.7 4 3.6 3 5 3Z"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="truck" viewBox="0 0 32 32"><path d="M3 23V7h16v16H12m7-11h6l4 6v5h-2m-6 0h-2M3 23h2M29 18h-7v-6"/><circle cx="8.5" cy="23.5" r="3.5"/><circle cx="24" cy="23.5" r="3.5"/></symbol>
+    <symbol id="building" viewBox="0 0 32 32"><path d="M2 28h28M5 28V9l14-6v25m0-16 8 3v13M10 12h4m-4 5h4m-4 5h4m9-3h1m-1 4h1"/></symbol>
+    <symbol id="bid" viewBox="0 0 32 32"><path d="M17 3H6v26h20V12l-9-9v9h9M10 12h2m-2 5h11m-11 5 3 3 7-6"/></symbol>
+    <symbol id="screen" viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="18" rx="2"/><path d="M16 23v5m-6 0h12M12 11l-4 3 4 3m8-6 4 3-4 3m-3-7-2 8"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 14a9 9 0 0 1-11-11 9.2 9.2 0 1 0 11 11Z"/></symbol>
+  </svg>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap mast">
+      <a class="brand" href="#home" aria-label="BLR Enterprises home"><span></span><span></span></a>
+      <nav aria-label="Main navigation" id="navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About us</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
       </nav>
-
-      <!-- Right Nav Options -->
-      <div class="nav-right">
-        <!-- Theme Switcher -->
-        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
-          <svg class="sun-icon" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
-            <path
-              d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 2.293a1 1 0 011.414 0l.707.707a1 1 0 01-1.414 1.414l-.707-.707a1 1 0 010-1.414zm4 4.707a1 1 0 01-1 1h-1a1 1 0 110-2h1a1 1 0 011 1zM11 16a1 1 0 11-2 0v-1a1 1 0 112 0v1zm6.707-1.707a1 1 0 010 1.414l-.707.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 103.636 5.05l-.707.707a1 1 0 101.414 1.414l.707-.707zM10 5a5 5 0 100 10 5 5 0 000-10z">
-            </path>
-          </svg>
-          <svg class="moon-icon" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
-            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
-          </svg>
-        </button>
-
-        <a href="#contact" class="btn btn-primary btn-sm header-cta">Get a Quote</a>
-
-        <!-- Mobile Menu Toggle Button -->
-        <button id="mobile-toggle" class="mobile-toggle-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
-        </button>
+      <div class="tools">
+        <button id="theme-toggle" aria-label="Switch to dark mode"><svg aria-hidden="true"><use href="#moon"/></svg> <svg aria-hidden="true"><use href="#sun"/></svg></button>
+        <a class="btn navy" href="#contact">Get a quote <svg aria-hidden="true"><use href="#out"/></svg></a>
+        <button id="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
       </div>
     </div>
   </header>
-
-  <!-- Mobile Overlay Menu -->
-  <div class="mobile-menu-overlay" id="mobile-menu" inert aria-hidden="true">
-    <nav class="mobile-menu-nav">
-      <a href="#home" class="mobile-link">Home</a>
-      <a href="#about" class="mobile-link">About Us</a>
-      <a href="#services" class="mobile-link">Our Services</a>
-      <a href="#credentials" class="mobile-link">Credentials</a>
-      <a href="#contact" class="mobile-link">Contact</a>
-      <a href="#contact" class="mobile-link btn btn-primary">Request Callback</a>
-    </nav>
-  </div>
-
-  <main id="main-content" tabindex="-1">
-  <!-- Hero Section -->
-  <section id="home" class="hero-section">
-    <div class="hero-bg-overlay"></div>
-    <div class="container hero-container">
-      <div class="hero-content">
-        <div class="hero-badge">
-          <span>Bengaluru based. India connected.</span>
-        </div>
-        <h1 class="hero-title brand-artwork">
-          <img src="assets/blr-enterprises.png" width="1254" height="1254" alt="BLR Enterprises" fetchpriority="high">
-        </h1>
-        <p class="hero-brand-message">Your next move. Our commitment.</p>
-        <p class="hero-subtitle">
-          Road freight, construction, procurement bids, and IT &amp; Consulting, with one team to help you get started.
-          Tell us what needs to move, what you’re ready to build, or which bid you have in mind.
-        </p>
-        <div class="hero-ctas">
-          <a href="#contact" class="btn btn-primary btn-lg">Discuss your requirements <span aria-hidden="true">↗</span></a>
-          <a href="#services" class="btn btn-outline btn-lg">Explore our services</a>
-        </div>
-        <div class="hero-contact"><span class="availability-dot" aria-hidden="true"></span> Prefer a conversation? <a href="tel:+919663990894">+91-9663990894</a></div>
+  <main id="main-content">
+    <section id="home" aria-label="BLR Enterprises highlights" aria-roledescription="carousel">
+      <div class="scenes" aria-hidden="true">
+        <img src="assets/freight.webp" fetchpriority="high" alt="" class="current">
+        <img src="assets/building.webp" alt="" fetchpriority="low">
+        <img src="assets/procurement.webp" alt="" fetchpriority="low">
+        <img src="assets/digital.webp" alt="" fetchpriority="low">
       </div>
-
-      <!-- Interactive Cards Panel (Floating in Hero) -->
-      <div class="hero-cards-grid">
-        <!-- Division 1: Logistics (Primary) -->
-        <div class="hero-card card-logistics">
-          <div class="logistics-heading">
-            <div>
-              <span class="service-number" aria-hidden="true">01 / TRANSPORT</span>
-              <h3>Road Logistics</h3>
-            </div>
-            <img class="logistics-logo" src="assets/blr-logistics.png" width="2172" height="724" alt="BLR Enterprises Logistics">
+      <div class="wrap banner">
+        <div class="pitch">
+          <p class="eyebrow">BLR Enterprises <i></i> Bengaluru, India</p>
+          <div aria-live="polite" aria-atomic="true" id="headline">
+            <h1>Moving India.<br>Building <em>tomorrow.</em></h1>
+            <p>Road logistics, construction, GeM procurement and IT consulting for businesses across India.</p>
           </div>
-          <p>Reliable freight trucking and supply chain operations, delivering payloads securely and on schedule across
-            India.</p>
-          <a href="#services" class="card-link" data-target-tab="logistics">Learn More &rarr;</a>
-        </div>
-        <!-- Division 2: Construction -->
-        <div class="hero-card card-construction">
-          <div class="card-glow"></div>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M3 21h18M3 10h18M5 6h14M19 10v11M5 10v11M9 14h6v7"></path>
-            </svg>
-          </div>
-          <span class="service-number" aria-hidden="true">02 / CONSTRUCTION</span>
-          <h3>Infrastructure</h3>
-          <p>Full-scale commercial, residential, and industrial building projects engineered from planning to delivery.
-          </p>
-          <a href="#services" class="card-link" data-target-tab="construction">Learn More &rarr;</a>
-        </div>
-        <a href="#services" class="procurement-hero-link" data-target-tab="procurement"><span><small>03 / PROCUREMENT</small>GeM Portal &amp; Procurement Bids</span><span aria-hidden="true">↗</span></a>
-        <a href="#services" class="procurement-hero-link it-hero-link" data-target-tab="it"><span><small>04 / TECHNOLOGY</small>IT &amp; Consulting</span><span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
-
-    <!-- Quick Stats Bar -->
-    <div class="hero-stats-bar">
-      <div class="container stats-container">
-        <div class="stat-item">
-          <span class="stat-number" data-target="150">0</span><span class="stat-plus">+</span>
-          <span class="stat-label">Projects Completed</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number" data-target="24">0</span><span class="stat-plus">/7</span>
-          <span class="stat-label">Logistics Support</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number" data-target="99">0</span><span class="stat-plus">%</span>
-          <span class="stat-label">On-Time Delivery</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
-          <span class="stat-label">B2B Compliance</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="section about-section">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tagline">Who We Are</span>
-        <h2>About BLR Enterprises</h2>
-        <div class="accent-line"></div>
-      </div>
-
-      <div class="grid grid-2-col about-grid">
-        <div class="about-text-content">
-          <h3>Built around your next project.</h3>
-          <p>
-            Established in Bengaluru, Karnataka, BLR Enterprises is a registered Micro Enterprise managed under the
-            proprietorship of <strong>Rajeswari Gujarati</strong>. We have built our reputation on a commitment to core
-            engineering excellence and seamless supply chain dispatch.
-          </p>
-          <p>
-            Whether you are planning a freight dispatch, a construction project, a procurement bid, or an IT project,
-            we help you outline the requirements and discuss the next steps with the right team.
-          </p>
-
-          <div class="values-list">
-            <div class="value-item">
-              <div class="value-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                </svg>
-              </div>
-              <div>
-                <h4>Careful planning</h4>
-                <p>Discuss site requirements, cargo handling and project scope from the start.</p>
-              </div>
-            </div>
-            <div class="value-item">
-              <div class="value-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <polyline points="12 6 12 12 16 14"></polyline>
-                </svg>
-              </div>
-              <div>
-                <h4>Clear next steps</h4>
-                <p>Confirm availability, timelines and a formal quotation with our team.</p>
-              </div>
-            </div>
+          <div class="hero-actions">
+            <a class="btn gold" id="explore" href="#services">Explore services <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="call" href="tel:+919663990894" aria-label="Call BLR Enterprises on +91 96639 90894"><svg aria-hidden="true"><use href="#phone"/></svg> +91 96639 90894</a>
           </div>
         </div>
-
-        <div class="about-visual">
-          <div class="badge-card bg-glass">
-            <div class="brand-artwork">
-              <img src="assets/blr-enterprises.png" width="1254" height="1254" alt="BLR Enterprises — Design, Engineer, Deliver">
-            </div>
-            <div class="badge-text-content">
-              <p class="desc">A dynamic business delivering building structures and integrated motorized heavy logistics
-                transport networks.</p>
-            </div>
-          </div>
+        <div class="controls">
+          <button aria-label="Previous highlight" id="prev"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button aria-label="Next highlight" id="next"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <span id="page-number">01</span><span class="track"></span><span>04</span>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Services Section -->
-  <section id="services" class="section services-section bg-alt">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tagline">What We Do</span>
-        <h2>Our Core Divisions</h2>
-        <div class="accent-line"></div>
-        <p class="section-subtitle">Explore road logistics, construction, procurement, and IT &amp; Consulting services.
-        </p>
-      </div>
-
-      <!-- Service Tabs Buttons -->
-      <div class="tabs-container" role="tablist" aria-label="Service divisions">
-        <button class="tab-btn active" data-tab="logistics" id="logistics-tab" role="tab" aria-selected="true" aria-controls="logistics-content">
-          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <rect x="1" y="3" width="15" height="13" rx="2" ry="2"></rect>
-            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
-            <circle cx="5.5" cy="18.5" r="2.5"></circle>
-            <circle cx="18.5" cy="18.5" r="2.5"></circle>
-          </svg>
-          Freight & Road Logistics
-        </button>
-        <button class="tab-btn" data-tab="construction" id="construction-tab" role="tab" aria-selected="false" aria-controls="construction-content" tabindex="-1">
-          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M3 21h18M3 10h18M5 6h14M19 10v11M5 10v11M9 14h6v7"></path>
-          </svg>
-          Building Construction
-        </button>
-        <button class="tab-btn" data-tab="procurement" id="procurement-tab" role="tab" aria-selected="false" aria-controls="procurement-content" tabindex="-1">
-          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3H5v18h14V3h-3M9 2h6v4H9zM8 11h8M8 15h8" /></svg>
-          GeM &amp; Procurement Bids
-        </button>
-        <button class="tab-btn" data-tab="it" id="it-tab" role="tab" aria-selected="false" aria-controls="it-content" tabindex="-1">IT &amp; Consulting</button>
-      </div>
-
-      <!-- Services Content Cards -->
-      <div class="tab-contents">
-        <div class="tab-content" id="it-content" role="tabpanel" aria-labelledby="it-tab" tabindex="0">
-          <div class="procurement-intro it-intro"><span class="section-tagline">IT &amp; Consulting</span><h3>Build your business presence online.</h3><p>Discuss business websites, responsive web design, project portfolios, and technology consulting with BLR Enterprises. Tell us what you want to build, improve, or connect.</p><a href="#contact" class="btn btn-primary" data-inquiry="it">Discuss an IT project ↗</a></div>
-          <div class="it-project-heading"><h3>Personal project portfolio</h3><p>Website projects by Rajesh Gujarati, brought together under BLR Enterprises’ IT &amp; Consulting services. These projects were originally created for friends’ businesses.</p><a href="https://gujaratiraj1.github.io/RajeshGujarati/#projects" target="_blank" rel="noopener noreferrer">View the original portfolio ↗</a></div>
-          <div class="it-project-grid"><article class="it-project-card"><div class="it-project-logo"><img src="assets/projects/manasyati.png" alt="Manasyati Engineering logo" width="240" height="120" loading="lazy"></div><div class="it-project-body"><span class="section-tagline">PROJECT 01</span><h4>Manasyati Engineering</h4><p>MEP Consultancy website featuring modern design, service showcases, and professional branding for engineering services.</p><ul class="it-project-tags" aria-label="Project features"><li>HTML/CSS</li><li>JavaScript</li><li>Responsive</li></ul><a href="https://www.manasyati.com/" target="_blank" rel="noopener noreferrer">Visit Manasyati Engineering <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div></article>
-<article class="it-project-card"><div class="it-project-logo"><img src="assets/projects/sams.png" alt="Sam's Interiors logo" width="240" height="120" loading="lazy"></div><div class="it-project-body"><span class="section-tagline">PROJECT 02</span><h4>Sam's Interiors</h4><p>Interior design portfolio with stunning gallery, project showcases, and elegant aesthetics reflecting the brand's creativity.</p><ul class="it-project-tags" aria-label="Project features"><li>Web Design</li><li>Portfolio</li><li>Gallery</li></ul><a href="https://www.samsinteriors.com/" target="_blank" rel="noopener noreferrer">Visit Sam's Interiors <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div></article>
-<article class="it-project-card"><div class="it-project-logo"><img src="assets/projects/kardhan.png" alt="Kardhan logo" width="240" height="120" loading="lazy"></div><div class="it-project-body"><span class="section-tagline">PROJECT 03</span><h4>Kardhan</h4><p>Business website with clean, professional layout and modern UI components for enhanced user experience.</p><ul class="it-project-tags" aria-label="Project features"><li>Business</li><li>Modern UI</li><li>SEO</li></ul><a href="https://kardhan.com/" target="_blank" rel="noopener noreferrer">Visit Kardhan <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div></article>
-<article class="it-project-card"><div class="it-project-logo"><img src="assets/projects/logo.png" alt="Sam's Print Studio logo" width="240" height="120" loading="lazy"></div><div class="it-project-body"><span class="section-tagline">PROJECT 04</span><h4>Sam's Print Studio</h4><p>A professional website for a print studio offering various printing services, custom designs, and high-quality prints.</p><ul class="it-project-tags" aria-label="Project features"><li>Web Development</li><li>Printing Services</li><li>Business</li></ul><a href="https://www.samsprintstudio.com/" target="_blank" rel="noopener noreferrer">Visit Sam's Print Studio <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div></article>
-<article class="it-project-card"><div class="it-project-logo"><img src="assets/projects/ugram.png" alt="UGRAM Buildtech logo" width="240" height="120" loading="lazy"></div><div class="it-project-body"><span class="section-tagline">PROJECT 05</span><h4>UGRAM Buildtech</h4><p>Corporate website for UGRAM™, a premium manufacturer of decorative breeze blocks and 3D architectural tiles.</p><ul class="it-project-tags" aria-label="Project features"><li>Web Development</li><li>Corporate Site</li><li>Responsive</li></ul><a href="https://ugrambuildtech.com/" target="_blank" rel="noopener noreferrer">Visit UGRAM Buildtech <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div></article></div>
+    </section>
+    <section id="services" aria-label="Our services">
+      <div class="service-nav">
+        <div class="wrap tabs" role="tablist" aria-label="Services">
+          <button id="logistics-tab" role="tab" aria-selected="true" aria-controls="logistics-content"><svg aria-hidden="true"><use href="#truck"/></svg> Road Logistics</button>
+          <button id="construction-tab" role="tab" tabindex="-1" aria-selected="false" aria-controls="construction-content"><svg aria-hidden="true"><use href="#building"/></svg> Construction</button>
+          <button id="procurement-tab" role="tab" tabindex="-1" aria-selected="false" aria-controls="procurement-content"><svg aria-hidden="true"><use href="#bid"/></svg> GeM &amp; Procurement</button>
+          <button id="it-tab" role="tab" tabindex="-1" aria-selected="false" aria-controls="it-content"><svg aria-hidden="true"><use href="#screen"/></svg> IT &amp; Consulting</button>
         </div>
-        <div class="tab-content" id="procurement-content" role="tabpanel" aria-labelledby="procurement-tab" tabindex="0">
-          <div class="grid grid-2-col service-card-grid procurement-service">
-            <div class="procurement-intro">
-              <span class="section-tagline">GeM portal &amp; procurement</span>
-              <h3>Your next bid starts with a conversation.</h3>
-              <p>BLR Enterprises also undertakes GeM portal and procurement bids. Share the opportunity with our team to discuss the requirements and proposed scope.</p>
-              <a href="#contact" class="btn btn-primary" data-inquiry="procurement">Discuss a procurement bid ↗</a>
-            </div>
-            <div class="service-text-pane">
-              <h3>Share your bid requirements</h3>
-              <p class="service-lead">For GeM portal enquiries and other procurement bid opportunities, include:</p>
-              <ul class="procurement-details">
-                <li><strong>Bid reference</strong><span>GeM bid number, tender reference, or an opportunity link.</span></li>
-                <li><strong>Scope of work</strong><span>Required goods or services, quantities, and delivery or project location.</span></li>
-                <li><strong>Key dates</strong><span>Submission deadline and expected delivery or completion timeline.</span></li>
+      </div>
+      <div class="wrap detail">
+        <article id="logistics-content" role="tabpanel" tabindex="0" aria-labelledby="logistics-tab">
+          <div class="split">
+            <div class="copy">
+              <p class="eyebrow">Road logistics</p>
+              <h2>Freight across India</h2>
+              <p>From bulk materials to heavy machinery, we plan road transport around your load, pickup point and delivery window.</p>
+              <ul class="ticks">
+                <li>Industrial cargo and construction materials</li>
+                <li>Heavy equipment and machinery transport</li>
+                <li>Trip coordination and delivery updates</li>
               </ul>
-              <p class="inquiry-note">Our team will confirm the scope and next steps after reviewing the bid requirements.</p>
+              <a class="btn primary" href="#contact" data-inquiry="logistics">Request a freight quote <svg aria-hidden="true"><use href="#arrow"/></svg></a>
             </div>
-            <div class="credential-card bg-glass treds-credential">
-              <div>
-                <span class="section-tagline">Supplier registration</span>
-                <h3>TReDS Registered · M1xchange</h3>
-                <p>BLR Enterprises is registered on TReDS through M1xchange. Contact our team for registration details for your GeM or procurement bid.</p>
-              </div>
-              <a href="#contact" class="btn btn-outline" data-inquiry="procurement">Ask about TReDS ↗</a>
-            </div>
+            <figure>
+              <img src="assets/logistics-service.png" alt="BLR freight truck on a highway at sunset" loading="lazy">
+              <img class="division-logo" src="assets/division.webp" alt="BLR Enterprises Logistics">
+            </figure>
           </div>
-        </div>
-        <!-- Logistics Division Content (Primary) -->
-        <div class="tab-content active" id="logistics-content" role="tabpanel" aria-labelledby="logistics-tab" tabindex="0">
-          <div class="grid grid-2-col service-card-grid">
-            <div>
-              <div class="service-media-pane">
-                <img src="assets/logistics-service.png" alt="Motorised Road Freight Transport" class="service-image" loading="lazy" decoding="async">
-                <div class="media-badge">
-                  <span class="code-title">NIC Code 49231</span>
-                  <span class="code-desc">Motorised Road Freight</span>
-                </div>
-              </div>
-              <div class="logistics-client">
-                <img src="assets/greenlam.png" alt="" width="113" height="54" loading="lazy">
-                <div>
-                  <h3>Greenlam Industries Limited</h3>
-                  <p>BLR Enterprises is a road logistics vendor for the Naidupeta branch.</p>
-                </div>
-              </div>
-            </div>
-            <div class="service-text-pane">
-              <img class="logistics-logo" src="assets/blr-logistics.png" width="2172" height="724" alt="BLR Enterprises — Logistics solutions. Delivering reliability.">
-              <h3>High-Capacity Cargo & Road Transport</h3>
-              <p class="service-lead">
-                Nationwide freight solutions offering secure and reliable transit pipelines for B2B cargo delivery.
-              </p>
-
-              <ul class="features-checklist">
-                <li>
-                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                  <span><strong>Motorised Road Freight:</strong> Fleet networks moving materials, bulk products, and
-                    industrial cargo safely.</span>
-                </li>
-                <li>
-                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                  <span><strong>Heavy Machinery Hauling:</strong> Infrastructure logistics, handling concrete, building
-                    steel, and equipment freight.</span>
-                </li>
-                <li>
-                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                  <span><strong>Supply Chain Tracking:</strong> Complete trip management with updates, ensuring safe
-                    handoffs at checkpoints.</span>
-                </li>
+          <aside class="client">
+            <img src="assets/greenlam.png" alt="Greenlam Industries Limited" width="113" height="54" loading="lazy">
+            <div><h3>Greenlam Industries Limited</h3><p>BLR Enterprises is a road logistics vendor for the Naidupeta branch.</p></div>
+          </aside>
+        </article>
+        <article id="construction-content" role="tabpanel" tabindex="0" aria-labelledby="construction-tab" hidden>
+          <div class="split">
+            <div class="copy">
+              <p class="eyebrow">Construction</p>
+              <h2>From site plan to handover</h2>
+              <p>We take on residential, commercial and industrial builds. Choose a turnkey project or a contract for a defined stage of construction.</p>
+              <ul class="ticks">
+                <li>Site supervision and scheduling</li>
+                <li>Material planning and structural detailing</li>
+                <li>Quality checks throughout the build</li>
               </ul>
-
-              <div class="service-footer">
-                <a href="#contact" class="btn btn-primary" data-inquiry="logistics">Request a freight quote</a>
-                <span class="service-badge bg-glass">Licensed Logistics Operator</span>
-              </div>
+              <a class="btn primary" href="#contact" data-inquiry="construction">Discuss a build <svg aria-hidden="true"><use href="#arrow"/></svg></a>
             </div>
+            <figure><img src="assets/building.webp" alt="An engineer reviewing a building site" loading="lazy"></figure>
           </div>
-        </div>
-
-        <!-- Construction Division Content -->
-        <div class="tab-content" id="construction-content" role="tabpanel" aria-labelledby="construction-tab" tabindex="0">
-          <div class="grid grid-2-col service-card-grid">
-            <div class="service-media-pane">
-              <img src="assets/construction-service.png" alt="Building Construction Engineering" class="service-image" loading="lazy" decoding="async">
-              <div class="media-badge">
-                <span class="code-title">NIC Code 41001</span>
-                <span class="code-desc">Construction of Buildings</span>
-              </div>
-            </div>
-            <div class="service-text-pane">
-              <h3>Infrastructure Engineering & Design-Build</h3>
-              <p class="service-lead">
-                Delivering commercial and residential structures on a turnkey or contract basis with high quality
-                controls.
-              </p>
-
-              <ul class="features-checklist">
-                <li>
-                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                  <span><strong>Turnkey Building Construction:</strong> Executing residential, administrative, and
-                    retail complex developments.</span>
-                </li>
-                <li>
-                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                  <span><strong>Project Management:</strong> Site supervision, scheduling, quality audits, material
-                    engineering, and structural detailing.</span>
-                </li>
-                <li>
-                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="20 6 9 17 4 12"></polyline>
-                  </svg>
-                  <span><strong>Own-Account & Fee Construction:</strong> Flexibly structured builder contracts tailored
-                    for development developers and private owners.</span>
-                </li>
+        </article>
+        <article id="procurement-content" role="tabpanel" tabindex="0" aria-labelledby="procurement-tab" hidden>
+          <div class="split">
+            <div class="copy">
+              <p class="eyebrow">GeM &amp; procurement</p>
+              <h2>Procurement bids</h2>
+              <p>We participate in Government e-Marketplace (GeM) and other procurement bids. Send us the opportunity so we can review the scope and deadline.</p>
+              <ul class="ticks">
+                <li>GeM bid number, tender reference or link</li>
+                <li>Goods or services, quantities and delivery location</li>
+                <li>Submission deadline and delivery schedule</li>
               </ul>
-
-              <div class="service-footer">
-                <a href="#contact" class="btn btn-primary" data-inquiry="construction">Discuss a construction project</a>
-                <span class="service-badge bg-glass">Manufacturing & Services Class</span>
-              </div>
+              <a class="btn primary" href="#contact" data-inquiry="procurement">Share a bid <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+            <figure><img src="assets/procurement.webp" alt="Reviewing procurement paperwork" loading="lazy"></figure>
+          </div>
+          <aside class="client"><svg aria-hidden="true"><use href="#bid"/></svg>
+            <div><h3>TReDS Registered · M1xchange</h3><p>BLR Enterprises is registered on TReDS through M1xchange.</p></div>
+            <a class="text-link" href="#contact" data-inquiry="procurement">Ask about TReDS <svg aria-hidden="true"><use href="#out"/></svg></a>
+          </aside>
+        </article>
+        <article id="it-content" role="tabpanel" tabindex="0" aria-labelledby="it-tab" hidden>
+          <div class="split">
+            <div class="copy">
+              <p class="eyebrow">IT &amp; consulting</p>
+              <h2>Websites for businesses</h2>
+              <p>We plan and build websites that help customers explore your work, compare services and get in touch.</p>
+              <ul class="ticks">
+                <li>Responsive design and development</li>
+                <li>Product catalogues and project galleries</li>
+                <li>Technology advice and website improvements</li>
+              </ul>
+              <a class="btn primary" href="#contact" data-inquiry="it">Discuss an IT project <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+            <figure><img src="assets/digital.webp" alt="Website design on desktop and laptop displays" loading="lazy"></figure>
+          </div>
+          <div class="portfolio">
+            <h3>Web development portfolio</h3>
+            <p>Personal projects by <a href="https://gujaratiraj1.github.io/RajeshGujarati/#projects" target="_blank" rel="noopener noreferrer">Rajesh Gujarati <svg aria-hidden="true"><use href="#out"/></svg></a></p>
+            <div class="projects">
+              <a href="https://www.manasyati.com/" target="_blank" rel="noopener noreferrer">
+                <img loading="lazy" src="assets/projects/manasyati.png" alt="">
+                <span><strong>Manasyati Engineering</strong>MEP consulting services and engineering capabilities.<small>HTML/CSS · JavaScript · Responsive</small></span><svg aria-hidden="true"><use href="#out"/></svg>
+              </a>
+              <a href="https://www.samsinteriors.com/" target="_blank" rel="noopener noreferrer">
+                <img loading="lazy" src="assets/projects/sams.png" alt="">
+                <span><strong>Sam’s Interiors</strong>A gallery of the studio’s interior design projects.<small>Web design · Portfolio · Gallery</small></span><svg aria-hidden="true"><use href="#out"/></svg>
+              </a>
+              <a href="https://kardhan.com/" target="_blank" rel="noopener noreferrer">
+                <img loading="lazy" src="assets/projects/kardhan.png" alt="">
+                <span><strong>Kardhan</strong>A business website focused on navigation and search visibility.<small>Business · UI design · SEO</small></span><svg aria-hidden="true"><use href="#out"/></svg>
+              </a>
+              <a href="https://www.samsprintstudio.com/" target="_blank" rel="noopener noreferrer">
+                <img loading="lazy" src="assets/projects/logo.png" alt="">
+                <span><strong>Sam’s Print Studio</strong>Custom designs and print services for local customers.<small>Web development · Print · Business</small></span><svg aria-hidden="true"><use href="#out"/></svg>
+              </a>
+              <a href="https://ugrambuildtech.com/" target="_blank" rel="noopener noreferrer">
+                <img loading="lazy" src="assets/projects/ugram.png" alt="">
+                <span><strong>UGRAM Buildtech</strong>A showcase of decorative breeze blocks and architectural tiles.<small>Web development · Corporate · Responsive</small></span><svg aria-hidden="true"><use href="#out"/></svg>
+              </a>
             </div>
           </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="band">
+      <div class="wrap split">
+        <figure><img src="assets/construction-service.png" alt="Building plans overlooking a construction site" loading="lazy"></figure>
+        <div class="copy">
+          <p class="eyebrow">About BLR Enterprises</p>
+          <h2>Based in Bengaluru.<br>Working across India.</h2>
+          <p>BLR Enterprises is a registered micro enterprise led by proprietor Rajeswari Gujarati. Our Bengaluru office is your point of contact for freight, construction, procurement and technology projects.</p>
+          <p>Planning a build that also needs material deliveries? Share the site address and schedule with us so we can coordinate both parts of the job.</p>
+          <a class="text-link" href="#contact" data-inquiry="both">Plan a combined project <svg aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Business Credentials Section -->
-  <section id="credentials" class="section credentials-section">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tagline">Corporate Trust</span>
-        <h2>Registrations & Compliance</h2>
-        <div class="accent-line"></div>
-        <p class="section-subtitle">BLR Enterprises maintains full corporate compliance with Government of India
-          regulations.</p>
+    <section id="credentials" class="wrap credentials">
+      <div>
+        <p class="eyebrow">Credentials</p>
+        <h2>Business registrations</h2>
+        <p>BLR Enterprises<br>Proprietorship · Bengaluru, Karnataka</p>
       </div>
-
-      <div class="grid grid-2-col credentials-grid">
-        <!-- Credential 1: GST Certificate -->
-        <div class="credential-card bg-glass">
-          <div class="credential-top">
-            <div class="emblem-wrapper">
-              <!-- Indian Government Emblem Graphic Recreated -->
-              <svg class="emblem-icon" viewBox="0 0 100 120" xmlns="http://www.w3.org/2000/svg">
-                <path d="M50,10 C50,10 65,30 65,50 C65,70 50,90 50,90 C50,90 35,70 35,50 C35,30 50,10 50,10 Z"
-                  fill="none" stroke="currentColor" stroke-width="4" />
-                <circle cx="50" cy="50" r="10" fill="currentColor" />
-                <path d="M10,95 L90,95 M20,105 L80,105" stroke="currentColor" stroke-width="4" stroke-linecap="round" />
-              </svg>
-            </div>
-            <div>
-              <span class="cred-authority">Government of India</span>
-              <h3>Form GST REG-06</h3>
-              <p class="cred-subtitle">Registration Certificate</p>
-            </div>
-          </div>
-          <div class="cred-body">
-            <div class="cred-meta-row">
-              <span class="meta-label">GSTIN / Number</span>
-              <span class="meta-val highlight-val font-mono">29BLUPG5562M1Z7</span>
-            </div>
-            <div class="cred-meta-row">
-              <span class="meta-label">Trade Name</span>
-              <span class="meta-val">BLR ENTERPRISES</span>
-            </div>
-            <div class="cred-meta-row">
-              <span class="meta-label">Constitution</span>
-              <span class="meta-val">Proprietorship</span>
-            </div>
-            <div class="cred-meta-row">
-              <span class="meta-label">Principal Place</span>
-              <span class="meta-val text-right">No.9, Sompura Gate, ARS Bhavisha, Kada Agrahara, Bengaluru,
-                562125</span>
-            </div>
-            <div class="cred-meta-row">
-              <span class="meta-label">Type & Validity</span>
-              <span class="meta-val">Regular / From 22/07/2026</span>
-            </div>
-          </div>
-          <div class="cred-footer">
-            <span class="status-indicator verified">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg>
-              Active Regular GSTIN
-            </span>
-          </div>
-        </div>
-
-        <!-- Credential 2: Udyam Certificate -->
-        <div class="credential-card bg-glass">
-          <div class="credential-top">
-            <div class="emblem-wrapper msme-badge">
-              <span class="msme-text">MSME</span>
-            </div>
-            <div>
-              <span class="cred-authority">Ministry of Micro, Small & Medium Enterprises</span>
-              <h3>Udyam Registration</h3>
-              <p class="cred-subtitle">MSME Certificate</p>
-            </div>
-          </div>
-          <div class="cred-body">
-            <div class="cred-meta-row">
-              <span class="meta-label">Udyam Reg Number</span>
-              <span class="meta-val highlight-val font-mono">UDYAM-KR-03-0731682</span>
-            </div>
-            <div class="cred-meta-row">
-              <span class="meta-label">Enterprise Type</span>
-              <span class="meta-val">Micro Enterprise (Trading Only)</span>
-            </div>
-            <div class="cred-meta-row">
-              <span class="meta-label">Major Activity</span>
-              <span class="meta-val">Trading</span>
-            </div>
-            <div class="cred-meta-row">
-              <span class="meta-label">NIC Classifications</span>
-              <span class="meta-val text-right">
-                49231 (Freight Transport)<br>
-                41001 (Building Construction)
-              </span>
-            </div>
-            <div class="cred-meta-row">
-              <span class="meta-label">Date of Reg</span>
-              <span class="meta-val">22/07/2026</span>
-            </div>
-          </div>
-          <div class="cred-footer">
-            <span class="status-indicator verified">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg>
-              MSME Verified
-            </span>
-          </div>
-        </div>
+      <div class="records">
+        <details>
+          <summary><span>GST registration</span> <b>29BLUPG5562M1Z7</b></summary>
+          <dl>
+            <dt>Certificate</dt><dd>Form GST REG-06</dd>
+            <dt>Registration type</dt><dd>Regular</dd>
+            <dt>Effective from</dt><dd>22 July 2026</dd>
+            <dt>Principal place</dt><dd>No. 9, Sompura Gate, ARS Bhavisha, Kada Agrahara, Bengaluru 562125</dd>
+          </dl>
+        </details>
+        <details>
+          <summary><span>Udyam registration</span> <b>UDYAM-KR-03-0731682</b></summary>
+          <dl>
+            <dt>MSME type</dt><dd>Micro enterprise</dd>
+            <dt>Major activity</dt><dd>Trading</dd>
+            <dt>Registered on</dt><dd>22 July 2026</dd>
+            <dt>NIC codes</dt><dd>49231 · Freight transport<br>41001 · Building construction</dd>
+          </dl>
+        </details>
       </div>
-    </div>
-  </section>
-
-  <section id="service-assistant" class="section service-assistant" hidden aria-labelledby="assistant-title">
-    <div class="container assistant-layout">
+    </section>
+<section id="service-assistant" class="section service-assistant" hidden aria-labelledby="assistant-title">
+    <div class="wrap assistant-layout">
       <div class="assistant-intro">
-        <span class="section-tagline">A little help getting started</span>
+        <span class="eyebrow">Service assistant</span>
         <h2 id="assistant-title">Tell us what you’re planning.</h2>
         <p>Explore our logistics, construction, procurement, and IT &amp; Consulting services, or find out which details to include in your inquiry.</p>
         <p>Our AI assistant provides general guidance. Our team confirms availability, schedules and formal quotations.</p>
@@ -535,208 +247,70 @@
           <textarea id="assistant-question" required maxlength="2000" rows="4" aria-describedby="assistant-note"
             placeholder="What details do you need for a freight quote?"></textarea>
           <p id="assistant-note" class="assistant-note">Each question is answered independently and sent to OpenAI for processing. Please leave out contact details and sensitive information.</p>
-          <button id="assistant-submit" class="btn btn-primary" type="submit">Ask about our services</button>
+          <button id="assistant-submit" class="btn primary" type="submit">Ask about our services</button>
         </form>
         <div id="assistant-reply" class="assistant-reply" role="status" aria-live="polite" aria-atomic="true"></div>
         <div class="assistant-actions">
-          <button id="assistant-handoff" class="btn btn-outline" type="button">Add my question to an inquiry</button>
-          <a href="tel:+919663990894" class="btn btn-outline">Call our team</a>
+          <button id="assistant-handoff" class="btn outline" type="button">Add my question to an inquiry</button>
+          <a href="tel:+919663990894" class="btn outline">Call our team</a>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- Interactive Contact Section -->
-  <section id="contact" class="section contact-section bg-alt">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tagline">Get In Touch</span>
-        <h2>Request a Commercial Quote</h2>
-        <div class="accent-line"></div>
-        <p class="section-subtitle">Discuss a freight dispatch, construction project, GeM portal enquiry, procurement bid, or IT project with our team.</p>
-      </div>
-
-      <div class="grid grid-2-col contact-grid">
-        <!-- Left Side: Contact Information & Map -->
-        <div class="contact-info-pane">
-          <h3>Contact Details</h3>
-          <p class="info-intro">Reach out to our principal office in Bengaluru. We serve corporate partners and private
-            clients nationwide.</p>
-
-          <div class="info-links">
-            <a href="tel:+919663990894" class="info-item-link">
-              <div class="info-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path
-                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                  </path>
-                </svg>
-              </div>
-              <div>
-                <span class="info-label">Phone Support</span>
-                <span class="info-value">+91-9663990894</span>
-              </div>
+    <section id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">Contact BLR</p>
+          <h2>Tell us about<br>your project.</h2>
+          <p>We’ll review the details with you and confirm availability, timing and pricing.</p>
+          <address>
+            <a href="tel:+919663990894"><svg aria-hidden="true"><use href="#phone"/></svg> +91 96639 90894</a>
+            <a id="general-email" href="mailto:info@blrenterprises.com">
+              <svg aria-hidden="true"><use href="#mail"/></svg>
+              <span><small>General enquiries</small>info@blrenterprises.com</span>
             </a>
-
-            <a href="mailto:blrenterprise2026@gmail.com" class="info-item-link">
-              <div class="info-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                  <polyline points="22,6 12,13 2,6"></polyline>
-                </svg>
-              </div>
-              <div>
-                <span class="info-label">Email Channels</span>
-                <span class="info-value">blrenterprise2026@gmail.com</span>
-              </div>
+            <a id="logistics-email" href="mailto:logistics@blrenterprises.com">
+              <svg aria-hidden="true"><use href="#mail"/></svg>
+              <span><small>Logistics enquiries</small>logistics@blrenterprises.com</span>
             </a>
-
-            <div class="info-item-link no-click">
-              <div class="info-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                  <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-              </div>
-              <div>
-                <span class="info-label">Registered Headquarters</span>
-                <span class="info-value">Ground Floor, No.9, Sompura Gate, ARS Bhavisha, Kada Agrahara, Bengaluru Urban,
-                  Karnataka - 562125</span>
-              </div>
-            </div>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Sompura+Gate+Kada+Agrahara+Bengaluru" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#pin"/></svg>
+              <span>Ground Floor, No. 9, Sompura Gate, ARS Bhavisha, Kada Agrahara, Bengaluru Urban, Karnataka 562125<br><u>View area on Google Maps</u> <svg aria-hidden="true"><use href="#out"/></svg></span>
+            </a>
+          </address>
+        </div>
+        <form id="quote-form" method="post">
+          <h3>Request a quote</h3>
+          <label>Service
+            <select id="form-division" name="division" required>
+              <option value="" disabled selected>Choose a service</option>
+              <option value="general">General enquiry</option>
+              <option value="logistics">Road Logistics</option>
+              <option value="construction">Construction</option>
+              <option value="procurement">GeM &amp; Procurement Bids</option>
+              <option value="it">IT &amp; Consulting</option>
+              <option value="both">Construction &amp; Logistics</option>
+            </select>
+          </label>
+          <div class="pair">
+            <label>Full name<input id="form-name" name="name" autocomplete="name" maxlength="120" required></label>
+            <label>Phone<input type="tel" id="form-phone" name="phone" autocomplete="tel" maxlength="30" required></label>
           </div>
-
-          <!-- Stylized Mock Map showing Sompura Gate Location -->
-          <a class="location-map bg-glass" href="https://www.google.com/maps/search/?api=1&amp;query=Sompura+Gate+Kada+Agrahara+Bengaluru" target="_blank" rel="noopener noreferrer" aria-label="Find the Sompura Gate area on Google Maps (opens a new tab)">
-            <div class="map-placeholder">
-              <div class="radar-dot"></div>
-              <div class="map-text">
-                <strong>BLR Enterprises Headquarters</strong>
-                <span>Sompura Gate, Kada Agrahara, Bengaluru</span>
-                <span class="map-link-label">View area on Google Maps ↗</span>
-              </div>
-            </div>
-          </a>
-        </div>
-
-        <!-- Right Side: Contact Query Form -->
-        <div class="contact-form-pane bg-glass">
-          <h3>Let’s talk about your requirements.</h3>
-          <p>Share a few details to start a conversation with our team.</p>
-
-          <form id="quote-form" class="quote-form" novalidate>
-            <div class="form-row">
-              <div class="form-group">
-                <label for="form-name">Full Name *</label>
-                <input type="text" id="form-name" name="name" required maxlength="120" autocomplete="name" placeholder="Your full name">
-              </div>
-            </div>
-
-            <div class="form-row grid grid-2-col gap-0">
-              <div class="form-group">
-                <label for="form-email">Business Email *</label>
-                <input type="email" id="form-email" name="email" required maxlength="254" autocomplete="email" placeholder="name@company.com">
-              </div>
-              <div class="form-group">
-                <label for="form-phone">Mobile / Phone *</label>
-                <input type="tel" id="form-phone" name="phone" required maxlength="30" autocomplete="tel" placeholder="Your contact number">
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="form-division">Select Division *</label>
-                <select id="form-division" name="division" required>
-                  <option value="" disabled selected>Choose a service...</option>
-                  <option value="construction">Building Infrastructure & Construction (NIC 41001)</option>
-                  <option value="logistics">Freight & Road Logistics (NIC 49231)</option>
-                  <option value="procurement">GeM Portal &amp; Procurement Bids</option>
-                  <option value="it">IT &amp; Consulting</option>
-                  <option value="both">Integrated Engineering + Logistics Contract</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="form-message">Project Description / Requirements *</label>
-                <textarea id="form-message" name="message" rows="5" required maxlength="1500"
-                  placeholder="Share your requirements, location and timeline. For procurement, include the bid reference and submission deadline."></textarea>
-              </div>
-            </div>
-
-            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-
-            <button type="submit" class="btn btn-primary btn-block">Submit Quotation Request</button>
-            <a id="email-draft" class="btn btn-outline btn-block" hidden>Open email draft</a>
-            <p class="inquiry-note">A request is not a confirmed booking. Our team will confirm availability and pricing.</p>
-          </form>
-          <noscript><p>Please <a href="mailto:blrenterprise2026@gmail.com">email our team</a> or call +91-9663990894 to make an inquiry.</p></noscript>
-        </div>
+          <label>Email address<input id="form-email" type="email" name="email" autocomplete="email" maxlength="254" required></label>
+          <label>Project details<textarea id="form-message" name="message" rows="4" maxlength="1500" placeholder="What do you need and by when?" required></textarea></label>
+          <p id="form-status" role="status"></p>
+          <button class="btn primary" type="submit">Prepare email enquiry</button>
+          <a class="btn primary" id="email-draft" hidden>Open email draft <svg aria-hidden="true"><use href="#out"/></svg></a>
+        </form>
+        <noscript>To request a quote, call us or use the relevant email link.</noscript>
       </div>
-    </div>
-  </section>
-
+    </section>
   </main>
-  <!-- Footer -->
-  <footer class="main-footer">
-    <div class="container footer-container">
-      <div class="footer-top grid grid-3-col">
-        <!-- Col 1: Brand Info -->
-        <div class="footer-col brand-col">
-          <div class="brand-artwork">
-            <img src="assets/blr-enterprises.png" width="1254" height="1254" alt="BLR Enterprises — Design, Engineer, Deliver">
-          </div>
-          <p class="brand-summary">
-            Road logistics, construction, procurement, and IT &amp; Consulting services from Bengaluru.
-          </p>
-        </div>
-
-        <!-- Col 2: Navigation Links -->
-        <div class="footer-col links-col">
-          <h4>Division Links</h4>
-          <ul class="footer-links">
-            <li><a href="#about">About Our Firm</a></li>
-            <li><a href="#services" data-target-tab="construction">Construction Division</a></li>
-            <li><a href="#services" data-target-tab="logistics">Road Logistics Division</a></li>
-            <li><a href="#services" data-target-tab="it">IT &amp; Consulting</a></li>
-            <li><a href="#services" data-target-tab="procurement">GeM &amp; Procurement Bids</a></li>
-            <li><a href="#credentials">Corporate Registrations</a></li>
-            <li><a href="#contact">Request Formal Quotation</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: Compliance & Legal -->
-        <div class="footer-col compliance-col">
-          <h4>Business Registrations</h4>
-          <ul class="compliance-details">
-            <li>
-              <span class="detail-label">GSTIN (Regular Registration)</span>
-              <span class="detail-value font-mono">29BLUPG5562M1Z7</span>
-            </li>
-            <li>
-              <span class="detail-label">Udyam Registration Number</span>
-              <span class="detail-value font-mono">UDYAM-KR-03-0731682</span>
-            </li>
-            <li>
-              <span class="detail-label">Constitution / Type</span>
-              <span class="detail-value">Proprietorship / Micro Enterprise</span>
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 BLR Enterprises. All rights reserved. Registered in Bengaluru, Karnataka, India.</p>
-        <p class="proprietor-tag">Proprietor: Rajeswari Gujarati</p>
-      </div>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#home" aria-label="BLR Enterprises home"><span></span><span></span></a>
+      <small>© 2026 BLR Enterprises</small>
+      <a href="#home">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
   </footer>
-
-  <!-- Core Script File -->
-  <script src="site-config.js"></script>
-  <script src="script.js"></script>
-  <script src="assistant.js"></script>
 </body>
-
 </html>

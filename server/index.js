@@ -6,6 +6,8 @@ import { askAstra } from './assistant.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const staticFiles = new Map([
+  ...['freight', 'building', 'procurement', 'digital', 'brand', 'division'].map(name =>
+    [`/assets/${name}.webp`, [`assets/${name}.webp`, 'image/webp']]),
   ['/assets/blr-enterprises.png', ['assets/blr-enterprises.png', 'image/png']],
   ['/assets/blr-logistics.png', ['assets/blr-logistics.png', 'image/png']],
   ['/', ['index.html', 'text/html']], ['/index.html', ['index.html', 'text/html']],
