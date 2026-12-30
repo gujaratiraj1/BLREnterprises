@@ -888,6 +888,28 @@ a {
   color: var(--text-secondary);
 }
 
+.logistics-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px 12px;
+  margin-bottom: 12px;
+}
+
+.logistics-logo {
+  display: block;
+  width: min(100%, 320px);
+  height: auto;
+  padding: 0 10px;
+  background: #fff;
+  border-radius: var(--border-radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.logistics-heading .logistics-logo { width: min(100%, 164px); }
+.service-text-pane .logistics-logo { margin-bottom: 20px; }
+
 .logistics-client {
   display: flex;
   align-items: center;
